@@ -1,0 +1,30 @@
+# Measure costs and energy prices. Table costs are what a planner would use; true costs add a hidden
+# building factor and noise. Assumptions for 2026, not quotes.
+measures:
+  facade:   {name: "External wall insulation (ETICS, 16 cm)", eur_per_m2: 195, u_after: 0.20, maintenance_share: 0.30, group: envelope}
+  roof:     {name: "Roof / top floor ceiling insulation",     eur_per_m2: 150, u_after: 0.14, maintenance_share: 0.25, group: envelope}
+  basement: {name: "Basement ceiling insulation",             eur_per_m2: 55,  u_after: 0.25, maintenance_share: 0.0,  group: envelope}
+  windows:  {name: "Triple-glazed windows",                   eur_per_m2: 680, u_after: 0.95, maintenance_share: 0.25, group: envelope}
+  heat_pump: {name: "Air-to-water heat pump (central)",       eur_base: 28000, eur_per_kw: 1700, maintenance_share: 0.15, group: heating}
+regional_factor: {berlin: 1.0, nrw: 0.96, hamburg: 1.06, munich: 1.18, other: 0.92}
+true_cost_noise: 0.10        # log-normal spread of what a measure really costs around the building's level
+energy:
+  gas_eur_kwh: 0.12
+  oil_eur_kwh: 0.11
+  district_eur_kwh: 0.15
+  heat_pump_eur_kwh: 0.27
+  co2_kg_kwh: {gas: 0.201, oil: 0.266, district: 0.18, heat_pump: 0.0}
+  gas_kwh_per_m3: 10.3
+finance:
+  years: 15
+  discount_rate: 0.05
+  value_uplift_per_class: 0.012   # assumed rise in market value per energy class gained
+  value_eur_m2: 2600              # assumed market value of the building per m² of living area
+  warm_rent_tolerance_eur_m2: 0.8 # assumed: rent increase beyond tenants' energy savings plus this much per m² a month is lost to hardship objections and vacancy
+rule_of_thumb_eur_m2:              # what a landlord's spreadsheet uses per m² living area, by measure
+  facade: 95
+  roof: 35
+  basement: 12
+  windows: 70
+  heat_pump: 120
+consultant: {eur_per_building: 1800, working_days: 10, field_error: 0.04}

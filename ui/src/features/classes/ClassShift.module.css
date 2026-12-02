@@ -1,0 +1,13 @@
+.fig { display: grid; gap: var(--space-3); }
+.chart { display: grid; grid-template-columns: repeat(9, 1fr); gap: var(--space-2); align-items: end; }
+.col { display: grid; gap: var(--space-1); }
+.bars { height: 11rem; display: flex; gap: 2px; align-items: flex-end; }
+.before, .after { display: block; flex: 1; }
+.before { background: var(--rule-strong); }
+.after { background: var(--ink); }
+.counts { font-size: var(--step--1); text-align: center; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.label { text-align: center; font-weight: 700; padding: 2px 0; }
+.cap { display: flex; gap: var(--space-2); align-items: center; font-size: var(--step--1); color: var(--ink-2); flex-wrap: wrap; }
+.kb, .ka { display: inline-block; width: 0.8rem; height: 0.8rem; }
+.kb { background: var(--rule-strong); }
+.ka { background: var(--ink); margin-left: var(--space-3); }

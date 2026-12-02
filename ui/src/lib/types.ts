@@ -1,0 +1,54 @@
+export type Shown = { value: string | number | boolean; unit: string; where: string };
+export type Doc = { id: string; kind: string; meta: Record<string, unknown>; shows: Record<string, Shown> };
+export type StoryDesign = {
+  package: string[];
+  believed: Record<string, string | number | boolean>;
+  predicted_capex: number;
+  true_capex: number;
+  predicted_npv: number;
+  true_npv: number;
+  class_after: string;
+  hours: number;
+  hallucinated: number;
+};
+export type Story = {
+  seed: number;
+  building: { id: string; region: string; year_built: number; units: number; living_area: number; heating: string; final_kwh_m2: number; class: string };
+  truth: Record<string, string | number | boolean>;
+  documents: Doc[];
+  best_true: { package: string[]; npv: number; class_after: string };
+  designs: Record<"status_quo" | "llm_alone" | "engine", StoryDesign>;
+};
+export type Design = {
+  design: string;
+  buildings: number;
+  regret_mean: number;
+  wrong_share: number;
+  capex_ape_median: number;
+  npv_error_median: number;
+  overpromise_mean: number;
+  field_accuracy: number;
+  hallucinated: number;
+  reviews: number;
+  requests: number;
+  model_eur_per_case: number;
+  other_eur_per_case: number;
+  hours_median: number;
+  hours_p90: number;
+  band_coverage: number | null;
+};
+export type QuoteRow = { quotes: number; with_problem: number; caught: number; false_flags: number; lines: number; overbilled: number; prevented: number };
+export type RagRow = { right: number; wrong: number; refused_right: number; refused_wrong: number };
+export type Snapshot = {
+  seeds: number[];
+  config_hash: string;
+  portfolios: number;
+  buildings: number;
+  history_projects: number;
+  designs: Design[];
+  paired_regret_vs_engine: Record<string, { mean: number; ci95: [number, number] }>;
+  classes: { names: string[]; before: number[]; after: number[] };
+  quotes: Record<"no_check" | "llm_alone" | "engine", QuoteRow>;
+  rag: Record<string, Record<string, RagRow>>;
+  stories: Story[];
+};

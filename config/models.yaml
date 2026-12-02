@@ -1,0 +1,13 @@
+# How the simulated models read documents, and what each call costs. Error rates are assumptions chosen
+# to be plausible for a 2026 multimodal model; the real client is in src/rce/extract/anthropic.py.
+tiers:
+  fast:   {model: claude-haiku-5-5,  field_error: 0.05, ocr_digit_error: 0.04, eur_per_doc: 0.004, seconds_per_doc: 2.5}
+  strong: {model: claude-sonnet-5-5, field_error: 0.02, ocr_digit_error: 0.015, eur_per_doc: 0.03, seconds_per_doc: 7.0}
+hallucinate_missing: 0.55      # a model asked for a field the documents do not show fills in a plausible value
+hallucinate_missing_with_evidence_rule: 0.04   # same, when every value must cite a page or region
+reads_m3_as_kwh: 0.4           # a model that is not told about units reads cubic metres as kWh
+reads_gross_as_living: 0.6
+llm_alone:
+  cost_guess_spread: 0.35      # log-normal error when the model estimates costs itself
+  picks_best_package: 0.55     # chance it names the best package of its own estimate, else a plausible neighbour
+human_review_minutes: 15

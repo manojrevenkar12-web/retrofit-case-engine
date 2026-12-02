@@ -1,0 +1,58 @@
+# Questions a landlord or an operator asks, with the passage that answers them ("none" = the rule book does
+# not cover it, so the right answer is to say so). Passages tagged changed=true changed in 2026.
+changed: [gmodg-replaces-geg, fossile-heating-landlord-share, bio-step, heat-pump-rent-efficiency, beg-envelope-eligible, beg-heating, beg-wpb-bonus]
+threshold: 4.0
+min_coverage: 0.4           # share of the question's words the passage must contain
+questions:
+  - {q: "Does a new heating system still have to use 65 percent renewable energy?", a: gmodg-replaces-geg}
+  - {q: "Gilt die 65-Prozent-Regel für neue Heizungen noch?", a: gmodg-replaces-geg}
+  - {q: "Which law replaced the Buildings Energy Act GEG and when?", a: gmodg-replaces-geg}
+  - {q: "If I install a new gas boiler in a rented building, do I pay part of the CO2 price from 2028?", a: fossile-heating-landlord-share}
+  - {q: "Who pays the gas network fees for a new gas heating from 2028?", a: fossile-heating-landlord-share}
+  - {q: "What share of climate-neutral fuel must a new gas heating use in 2030?", a: bio-step}
+  - {q: "Wie hoch ist der Bio-Anteil für neue Gasheizungen ab 2035?", a: bio-step}
+  - {q: "Can I pass the full heat pump cost to tenants if the seasonal performance factor is low?", a: heat-pump-rent-efficiency}
+  - {q: "Which seasonal performance factor does a heat pump need for the full rent increase?", a: heat-pump-rent-efficiency}
+  - {q: "By how much can I raise the rent after insulating the facade?", a: rent-559}
+  - {q: "What is the cap per square metre on modernisation rent increases within six years?", a: rent-559}
+  - {q: "Wie viel Prozent der Modernisierungskosten darf ich auf die Jahresmiete umlegen?", a: rent-559}
+  - {q: "How much rent increase is allowed for a subsidised heat pump, and what is the cap per square metre?", a: rent-559e}
+  - {q: "Is the heating modernisation rent increase capped at 0.50 euros per square metre?", a: rent-559e}
+  - {q: "How is the CO2 cost split between landlord and tenant for existing heating?", a: co2-split}
+  - {q: "My building emits 40 kg CO2 per square metre a year. What share of the CO2 cost do I pay as landlord?", a: co2-split}
+  - {q: "Wer zahlt den CO2-Preis bei Gebäuden mit über 52 kg CO2 pro Quadratmeter?", a: co2-split}
+  - {q: "What subsidy rate does BEG give for facade insulation?", a: beg-envelope}
+  - {q: "Does the iSFP bonus apply to new windows?", a: beg-envelope}
+  - {q: "What are the eligible costs per flat for envelope measures in a building with ten flats?", a: beg-envelope-eligible}
+  - {q: "Förderfähige Kosten für Dämmung mit iSFP für die erste Wohneinheit?", a: beg-envelope-eligible}
+  - {q: "Did the eligible costs for insulation fall with the number of flats after the 2026 reform?", a: beg-envelope-eligible}
+  - {q: "What base subsidy does a landlord get for a heat pump in a rented building?", a: beg-heating}
+  - {q: "Is there still an efficiency bonus for heat pumps?", a: beg-heating}
+  - {q: "Eligible heating costs for the first flat since July 2026?", a: beg-heating}
+  - {q: "Is there a bonus for worst-performing buildings, and does it cover windows?", a: beg-wpb-bonus}
+  - {q: "When does the worst performing building bonus start?", a: beg-wpb-bonus}
+  - {q: "By when must a city with more than 100,000 inhabitants publish its heat plan?", a: heat-planning}
+  - {q: "Bis wann müssen kleinere Gemeinden einen Wärmeplan vorlegen?", a: heat-planning}
+  - {q: "Does the tenant pay all the CO2 cost when the building emits less than 12 kg per square metre?", a: co2-split}
+  - {q: "What is the property transfer tax in Berlin?", a: none}
+  - {q: "How long does planning permission for a roof extension take in Munich?", a: none}
+  - {q: "Can I evict a tenant who refuses access for the works?", a: none}
+  - {q: "What interest rate does the KfW loan 261 have today?", a: none}
+  - {q: "Which insulation brand is the cheapest?", a: none}
+  - {q: "Wie hoch ist die Grundsteuer in Hamburg?", a: none}
+  - {q: "Do I need a permit for scaffolding on a public pavement?", a: none}
+  - {q: "What is the VAT rate on solar panels for flats?", a: none}
+# Written before any tuning and only scored in the held-out run.
+heldout_questions:
+  - {q: "Is the 65% renewable requirement for heating gone since summer 2026?", a: gmodg-replaces-geg}
+  - {q: "As a landlord installing an oil heating in 2028, what part of the CO2 price do I carry?", a: fossile-heating-landlord-share}
+  - {q: "What minimum renewable fuel share applies to a new fossil heating in 2040?", a: bio-step}
+  - {q: "Does the efficiency condition for heat pump rent increases apply to a building from 2005?", a: heat-pump-rent-efficiency}
+  - {q: "The current rent is 6.50 euros per square metre. What is the maximum modernisation increase in six years?", a: rent-559}
+  - {q: "Do I deduct subsidies before calculating the 10 percent heating modernisation increase?", a: rent-559e}
+  - {q: "At 20 kg CO2 per square metre, what share of the CO2 price does the landlord pay?", a: co2-split}
+  - {q: "Zuschuss für Fenstertausch und Dämmung der Fassade in Prozent?", a: beg-envelope}
+  - {q: "Eligible insulation costs for the 8th flat with an individual renovation roadmap?", a: beg-envelope-eligible}
+  - {q: "Was the heat pump efficiency bonus removed in July 2026?", a: beg-heating}
+  - {q: "Who can claim the energy loan for a holiday home in Spain?", a: none}
+  - {q: "How do I register a rental contract with the tax office?", a: none}

@@ -1,0 +1,36 @@
+# Rules as of December 2026, paraphrased. Sources are listed in config/rulebook/*.md. Verify before use.
+co2_price_eur_t: 60
+co2_split_tiers:              # CO2KostAufG stepped model for existing heating: (kg CO2 per m² and year, landlord share)
+  - [12, 0.0]
+  - [17, 0.10]
+  - [22, 0.20]
+  - [27, 0.30]
+  - [32, 0.40]
+  - [37, 0.50]
+  - [42, 0.60]
+  - [47, 0.70]
+  - [52, 0.80]
+  - [.inf, 0.95]
+modernisation_rent:            # §559 / §559e BGB
+  envelope_rate: 0.08
+  heating_rate: 0.10           # §559e, subsidies deducted
+  cap_eur_m2_6y: 3.0
+  cap_eur_m2_6y_low_rent: 2.0  # when the rent is below 7 €/m²
+  low_rent_threshold: 7.0
+  heating_cap_eur_m2: 0.50
+  heat_pump_min_spf: 2.5       # GModG: full rent increase only for an efficient heat pump, else half (buildings before 1996)
+  heat_pump_low_spf_factor: 0.5
+subsidy:                       # BEG EM after the July 2026 reform
+  envelope_rate: 0.15
+  isfp_bonus: 0.05             # insulation measures from an individual renovation roadmap (iSFP)
+  envelope_eligible_per_unit: [30000, 15000, 8000]       # 1st unit, units 2-6, from unit 7
+  envelope_eligible_per_unit_isfp: [60000, 30000, 15000]
+  isfp_bonus_windows: false    # the bonus applies to insulation, not to windows
+  heating_rate_landlord: 0.30  # heat pump, landlord (owner-occupier bonuses do not apply)
+  heating_eligible_per_unit: [28000, 15000, 8000]
+  assume_isfp: true            # Wallround plans every case with an iSFP
+outdated:                      # what a model trained before July 2026 tends to apply
+  envelope_eligible_per_unit: [60000, 60000, 60000]   # flat 60k per unit with iSFP, no degression
+  heating_eligible_per_unit: [30000, 15000, 8000]
+  heating_rate_landlord: 0.35  # included the efficiency bonus, removed 21.07.2026
+  heat_pump_min_spf: 0.0       # no efficiency condition on the rent increase

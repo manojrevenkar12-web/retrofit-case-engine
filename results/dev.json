@@ -1,0 +1,797 @@
+{
+ "split": "dev",
+ "seeds": [
+  1,
+  2
+ ],
+ "config_hash": "0b7795930c8452cf",
+ "generated": "2026-12-02",
+ "portfolios": 2,
+ "buildings": 240,
+ "history_projects": 763,
+ "designs": [
+  {
+   "design": "status_quo",
+   "buildings": 240,
+   "regret_mean": 8261.097288736206,
+   "wrong_share": 0.075,
+   "capex_ape_median": 0.36447757601342284,
+   "npv_error_median": 50826.41600199649,
+   "overpromise_mean": 60445.60070296877,
+   "warm_rent_err_median": 0.9394113016701597,
+   "subsidy_err_median": 15417.128232230814,
+   "field_accuracy": 1.0,
+   "hallucinated": 0,
+   "reviews": 0,
+   "requests": 0,
+   "model_eur_per_case": 0.0,
+   "other_eur_per_case": 1800.0,
+   "hours_median": 336.0,
+   "hours_p90": 336.0,
+   "band_coverage": null
+  },
+  {
+   "design": "llm_alone",
+   "buildings": 240,
+   "regret_mean": 27601.5000156162,
+   "wrong_share": 0.37083333333333335,
+   "capex_ape_median": 0.24567835154793136,
+   "npv_error_median": 60301.79721681126,
+   "overpromise_mean": 71737.00345651036,
+   "warm_rent_err_median": 0.6821696185832982,
+   "subsidy_err_median": 11919.749608883449,
+   "field_accuracy": 0.6215909090909091,
+   "hallucinated": 95,
+   "reviews": 0,
+   "requests": 0,
+   "model_eur_per_case": 0.11900000000000001,
+   "other_eur_per_case": 0.0,
+   "hours_median": 0.014166666666666666,
+   "hours_p90": 0.01611111111111111,
+   "band_coverage": null
+  },
+  {
+   "design": "engine",
+   "buildings": 240,
+   "regret_mean": 6578.532259057808,
+   "wrong_share": 0.08333333333333333,
+   "capex_ape_median": 0.12016408512738622,
+   "npv_error_median": 14471.183345978105,
+   "overpromise_mean": 8770.77148976992,
+   "warm_rent_err_median": 0.06461849955610774,
+   "subsidy_err_median": 5805.555444681622,
+   "field_accuracy": 0.9378156565656565,
+   "hallucinated": 0,
+   "reviews": 11,
+   "requests": 35,
+   "model_eur_per_case": 0.061700000000000005,
+   "other_eur_per_case": 0.6875,
+   "hours_median": 0.0059722222222222225,
+   "hours_p90": 72.00208333333333,
+   "band_coverage": 0.7415254237288136
+  },
+  {
+   "design": "no_cross_checks",
+   "buildings": 240,
+   "regret_mean": 7122.834944679549,
+   "wrong_share": 0.09166666666666666,
+   "capex_ape_median": 0.12020101026538883,
+   "npv_error_median": 14437.524481545202,
+   "overpromise_mean": 8794.91721204739,
+   "warm_rent_err_median": 0.06506020651101477,
+   "subsidy_err_median": 5802.72874182401,
+   "field_accuracy": 0.931111111111111,
+   "hallucinated": 0,
+   "reviews": 0,
+   "requests": 35,
+   "model_eur_per_case": 0.05345,
+   "other_eur_per_case": 0.0,
+   "hours_median": 0.004722222222222222,
+   "hours_p90": 72.00208333333333,
+   "band_coverage": 0.7415254237288136
+  },
+  {
+   "design": "no_evidence_rule",
+   "buildings": 240,
+   "regret_mean": 12946.577256807399,
+   "wrong_share": 0.17916666666666667,
+   "capex_ape_median": 0.11057090971666941,
+   "npv_error_median": 15429.887509592954,
+   "overpromise_mean": 14671.13224794968,
+   "warm_rent_err_median": 0.08773271783922845,
+   "subsidy_err_median": 5012.947926258963,
+   "field_accuracy": 0.9084301346801344,
+   "hallucinated": 59,
+   "reviews": 690,
+   "requests": 13,
+   "model_eur_per_case": 0.41657500000000003,
+   "other_eur_per_case": 43.125,
+   "hours_median": 1.5315972222222223,
+   "hours_p90": 2.5377777777777775,
+   "band_coverage": 0.7307692307692307
+  },
+  {
+   "design": "no_cost_model",
+   "buildings": 240,
+   "regret_mean": 7587.56165947173,
+   "wrong_share": 0.09583333333333334,
+   "capex_ape_median": 0.17112934152972661,
+   "npv_error_median": 20737.038231853363,
+   "overpromise_mean": 29574.36960066536,
+   "warm_rent_err_median": 0.08574049578124998,
+   "subsidy_err_median": 8120.176602979354,
+   "field_accuracy": 0.9369823232323232,
+   "hallucinated": 0,
+   "reviews": 11,
+   "requests": 38,
+   "model_eur_per_case": 0.061700000000000005,
+   "other_eur_per_case": 0.6875,
+   "hours_median": 0.0059722222222222225,
+   "hours_p90": 72.0021388888889,
+   "band_coverage": null
+  },
+  {
+   "design": "no_bill_calibration",
+   "buildings": 240,
+   "regret_mean": 6521.224034526886,
+   "wrong_share": 0.0875,
+   "capex_ape_median": 0.1171034577002279,
+   "npv_error_median": 14409.770591282548,
+   "overpromise_mean": 8901.03983586927,
+   "warm_rent_err_median": 0.06810249886002902,
+   "subsidy_err_median": 5805.555444681622,
+   "field_accuracy": 0.9378156565656565,
+   "hallucinated": 0,
+   "reviews": 11,
+   "requests": 35,
+   "model_eur_per_case": 0.061700000000000005,
+   "other_eur_per_case": 0.6875,
+   "hours_median": 0.0059722222222222225,
+   "hours_p90": 72.00208333333333,
+   "band_coverage": 0.7489361702127659
+  },
+  {
+   "design": "fast_model_only",
+   "buildings": 240,
+   "regret_mean": 10909.688355147839,
+   "wrong_share": 0.13333333333333333,
+   "capex_ape_median": 0.1272045508250809,
+   "npv_error_median": 16741.192480062273,
+   "overpromise_mean": 12384.754415397494,
+   "warm_rent_err_median": 0.08114294880863021,
+   "subsidy_err_median": 5968.583898626248,
+   "field_accuracy": 0.9165109427609427,
+   "hallucinated": 8,
+   "reviews": 163,
+   "requests": 31,
+   "model_eur_per_case": 0.013200000000000005,
+   "other_eur_per_case": 10.1875,
+   "hours_median": 0.5020833333333333,
+   "hours_p90": 72.00138888888888,
+   "band_coverage": 0.6709401709401709
+  },
+  {
+   "design": "rules_from_model_memory",
+   "buildings": 240,
+   "regret_mean": 6409.496991444345,
+   "wrong_share": 0.07916666666666666,
+   "capex_ape_median": 0.12018254769638753,
+   "npv_error_median": 14672.991127449517,
+   "overpromise_mean": 14311.729927206496,
+   "warm_rent_err_median": 0.057509483043972444,
+   "subsidy_err_median": 7130.098524512829,
+   "field_accuracy": 0.9382786195286195,
+   "hallucinated": 0,
+   "reviews": 11,
+   "requests": 41,
+   "model_eur_per_case": 0.061700000000000005,
+   "other_eur_per_case": 0.6875,
+   "hours_median": 0.0059722222222222225,
+   "hours_p90": 72.00270833333335,
+   "band_coverage": 0.7330508474576272
+  }
+ ],
+ "paired_regret_vs_engine": {
+  "status_quo": {
+   "mean": 1682.5650296783983,
+   "ci95": [
+    -1088.50845678021,
+    4324.300951244295
+   ]
+  },
+  "llm_alone": {
+   "mean": 21022.967756558388,
+   "ci95": [
+    16608.386223677488,
+    25571.280447019275
+   ]
+  }
+ },
+ "npv_error_diff_ci95": [
+  32344.16033773629,
+  43016.89513737623
+ ],
+ "classes": {
+  "names": [
+   "A+",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H"
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   7,
+   48,
+   74,
+   69,
+   38,
+   4
+  ],
+  "after": [
+   157,
+   39,
+   11,
+   11,
+   6,
+   9,
+   6,
+   1,
+   0
+  ]
+ },
+ "packages": [
+  [
+   "facade+basement+heat_pump",
+   72
+  ],
+  [
+   "basement+heat_pump",
+   54
+  ],
+  [
+   "facade+roof+basement+heat_pump",
+   43
+  ],
+  [
+   "roof+basement+heat_pump",
+   25
+  ],
+  [
+   "roof+basement",
+   10
+  ],
+  [
+   "roof",
+   6
+  ],
+  [
+   "basement+windows+heat_pump",
+   6
+  ],
+  [
+   "facade+roof",
+   5
+  ]
+ ],
+ "quotes": {
+  "no_check": {
+   "quotes": 236,
+   "with_problem": 74,
+   "caught": 0,
+   "false_flags": 0,
+   "lines": 665,
+   "overbilled": 4127373.268763461,
+   "prevented": 0.0
+  },
+  "llm_alone": {
+   "quotes": 236,
+   "with_problem": 74,
+   "caught": 36,
+   "false_flags": 63,
+   "lines": 665,
+   "overbilled": 4127373.268763461,
+   "prevented": 1780707.1961345784
+  },
+  "engine": {
+   "quotes": 236,
+   "with_problem": 74,
+   "caught": 66,
+   "false_flags": 31,
+   "lines": 665,
+   "overbilled": 4127373.268763461,
+   "prevented": 3977929.9860383645
+  }
+ },
+ "rag": {
+  "questions": {
+   "model_memory": {
+    "right": 15,
+    "wrong": 22,
+    "refused_right": 1,
+    "refused_wrong": 0
+   },
+   "rule_book": {
+    "right": 28,
+    "wrong": 1,
+    "refused_right": 8,
+    "refused_wrong": 1
+   },
+   "rule_book_no_threshold": {
+    "right": 29,
+    "wrong": 9,
+    "refused_right": 0,
+    "refused_wrong": 0
+   }
+  }
+ },
+ "stories": [
+  {
+   "building": {
+    "id": "B01-003",
+    "region": "nrw",
+    "year_built": 1959,
+    "units": 4,
+    "living_area": 317.0,
+    "heating": "gas",
+    "final_kwh_m2": 276.9,
+    "class": "G"
+   },
+   "truth": {
+    "year_built": 1959,
+    "units": 4,
+    "floors": 3,
+    "living_area": 317.0,
+    "heating": "gas",
+    "heating_age": 12,
+    "final_kwh_m2": 276.9,
+    "annual_kwh": 47132.5,
+    "windows_done": true,
+    "roof_done": false,
+    "facade_done": false
+   },
+   "documents": [
+    {
+     "id": "B01-003-cert",
+     "kind": "energy_certificate",
+     "meta": {
+      "type": "consumption",
+      "outdated": true
+     },
+     "shows": {
+      "year_built": {
+       "value": 1959,
+       "unit": "year",
+       "where": "p1 Baujahr Geb\u00e4ude"
+      },
+      "units": {
+       "value": 4,
+       "unit": "flats",
+       "where": "p1 Anzahl Wohnungen"
+      },
+      "living_area": {
+       "value": 396,
+       "unit": "m\u00b2 AN",
+       "where": "p1 Geb\u00e4udenutzfl\u00e4che (AN)"
+      },
+      "heating": {
+       "value": "gas",
+       "unit": "carrier",
+       "where": "p1 Wesentliche Energietr\u00e4ger"
+      },
+      "final_kwh_m2": {
+       "value": 140.3,
+       "unit": "kWh/(m\u00b2AN\u00b7a)",
+       "where": "p3 Endenergieverbrauch"
+      }
+     }
+    },
+    {
+     "id": "B01-003-bills",
+     "kind": "utility_bills",
+     "meta": {
+      "years": [
+       46257,
+       56040,
+       52393
+      ]
+     },
+     "shows": {
+      "annual_kwh": {
+       "value": 51563,
+       "unit": "kWh",
+       "where": "bills 2023-2025 Verbrauch"
+      },
+      "heating": {
+       "value": "gas",
+       "unit": "carrier",
+       "where": "bill header supplier"
+      }
+     }
+    },
+    {
+     "id": "B01-003-plan",
+     "kind": "floor_plan",
+     "meta": {
+      "gross": false
+     },
+     "shows": {
+      "units": {
+       "value": 4,
+       "unit": "flats",
+       "where": "plan legend Wohnungen"
+      },
+      "living_area": {
+       "value": 317,
+       "unit": "m\u00b2 Wohnfl\u00e4che",
+       "where": "plan legend Fl\u00e4chenaufstellung"
+      }
+     }
+    },
+    {
+     "id": "B01-003-photos",
+     "kind": "photos",
+     "meta": {},
+     "shows": {
+      "windows_done": {
+       "value": true,
+       "unit": "visible",
+       "where": "photo 2 windows"
+      },
+      "roof_done": {
+       "value": false,
+       "unit": "visible",
+       "where": "photo 3 roof"
+      },
+      "facade_done": {
+       "value": false,
+       "unit": "visible",
+       "where": "photo 1 facade"
+      },
+      "heating": {
+       "value": "gas",
+       "unit": "nameplate",
+       "where": "photo 4 boiler room"
+      },
+      "heating_age": {
+       "value": 12,
+       "unit": "years",
+       "where": "photo 4 nameplate"
+      },
+      "floors": {
+       "value": 3,
+       "unit": "storeys",
+       "where": "photo 1 facade"
+      }
+     }
+    }
+   ],
+   "best_true": {
+    "package": [
+     "roof"
+    ],
+    "npv": 1450.4445287186063,
+    "class_after": "F"
+   },
+   "designs": {
+    "status_quo": {
+     "package": [
+      "facade",
+      "roof",
+      "heat_pump"
+     ],
+     "believed": {
+      "year_built": 1959,
+      "units": 4,
+      "floors": 3,
+      "living_area": 305.2,
+      "heating": "gas",
+      "heating_age": 12,
+      "final_kwh_m2": 276.9,
+      "annual_kwh": 47132.5,
+      "windows_done": true,
+      "roof_done": false,
+      "facade_done": false
+     },
+     "predicted_capex": 76306.53905105397,
+     "true_capex": 186838.59033304776,
+     "predicted_npv": 55370.709513411566,
+     "true_npv": -8104.122589077058,
+     "class_after": "A+",
+     "hours": 336.0,
+     "hallucinated": 0
+    },
+    "llm_alone": {
+     "package": [
+      "basement",
+      "heat_pump"
+     ],
+     "believed": {
+      "year_built": 1959,
+      "units": 4,
+      "living_area": 396,
+      "heating": "gas",
+      "final_kwh_m2": 140.3,
+      "roof_done": false,
+      "facade_done": false,
+      "floors": 3,
+      "annual_kwh": 51563,
+      "heating_age": 24,
+      "windows_done": true
+     },
+     "predicted_capex": 69797.3773086625,
+     "true_capex": 105798.11503211969,
+     "predicted_npv": 61855.326593181424,
+     "true_npv": -25911.532073164584,
+     "class_after": "C",
+     "hours": 0.01611111111111111,
+     "hallucinated": 0
+    },
+    "engine": {
+     "package": [
+      "roof",
+      "basement"
+     ],
+     "believed": {
+      "year_built": 1957.0,
+      "units": 4,
+      "floors": 3,
+      "living_area": 317,
+      "heating": "gas",
+      "heating_age": 12,
+      "final_kwh_m2": 175.4,
+      "annual_kwh": 51563,
+      "windows_done": true,
+      "roof_done": false,
+      "facade_done": false
+     },
+     "predicted_capex": 35250.11466952352,
+     "true_capex": 34112.65397591755,
+     "predicted_npv": 11315.377677921206,
+     "true_npv": 462.07018078250803,
+     "class_after": "F",
+     "hours": 0.002777777777777778,
+     "hallucinated": 0
+    }
+   },
+   "seed": 1
+  },
+  {
+   "building": {
+    "id": "B02-000",
+    "region": "other",
+    "year_built": 1991,
+    "units": 7,
+    "living_area": 549.0,
+    "heating": "gas",
+    "final_kwh_m2": 172.0,
+    "class": "E"
+   },
+   "truth": {
+    "year_built": 1991,
+    "units": 7,
+    "floors": 3,
+    "living_area": 549.0,
+    "heating": "gas",
+    "heating_age": 11,
+    "final_kwh_m2": 172.0,
+    "annual_kwh": 67545.3,
+    "windows_done": false,
+    "roof_done": false,
+    "facade_done": false
+   },
+   "documents": [
+    {
+     "id": "B02-000-cert",
+     "kind": "energy_certificate",
+     "meta": {
+      "type": "consumption",
+      "outdated": false
+     },
+     "shows": {
+      "year_built": {
+       "value": 1991,
+       "unit": "year",
+       "where": "p1 Baujahr Geb\u00e4ude"
+      },
+      "units": {
+       "value": 7,
+       "unit": "flats",
+       "where": "p1 Anzahl Wohnungen"
+      },
+      "living_area": {
+       "value": 686,
+       "unit": "m\u00b2 AN",
+       "where": "p1 Geb\u00e4udenutzfl\u00e4che (AN)"
+      },
+      "heating": {
+       "value": "gas",
+       "unit": "carrier",
+       "where": "p1 Wesentliche Energietr\u00e4ger"
+      },
+      "final_kwh_m2": {
+       "value": 91.3,
+       "unit": "kWh/(m\u00b2AN\u00b7a)",
+       "where": "p3 Endenergieverbrauch"
+      }
+     }
+    },
+    {
+     "id": "B02-000-bills",
+     "kind": "utility_bills",
+     "meta": {
+      "years": [
+       69641,
+       58855,
+       67004
+      ]
+     },
+     "shows": {
+      "annual_kwh": {
+       "value": 65167,
+       "unit": "kWh",
+       "where": "bills 2023-2025 Verbrauch"
+      },
+      "heating": {
+       "value": "gas",
+       "unit": "carrier",
+       "where": "bill header supplier"
+      }
+     }
+    },
+    {
+     "id": "B02-000-plan",
+     "kind": "floor_plan",
+     "meta": {
+      "gross": true
+     },
+     "shows": {
+      "units": {
+       "value": 7,
+       "unit": "flats",
+       "where": "plan legend Wohnungen"
+      },
+      "living_area": {
+       "value": 703,
+       "unit": "m\u00b2 BGF",
+       "where": "plan legend Fl\u00e4chenaufstellung"
+      }
+     }
+    },
+    {
+     "id": "B02-000-photos",
+     "kind": "photos",
+     "meta": {},
+     "shows": {
+      "windows_done": {
+       "value": false,
+       "unit": "visible",
+       "where": "photo 2 windows"
+      },
+      "roof_done": {
+       "value": false,
+       "unit": "visible",
+       "where": "photo 3 roof"
+      },
+      "facade_done": {
+       "value": false,
+       "unit": "visible",
+       "where": "photo 1 facade"
+      },
+      "heating": {
+       "value": "gas",
+       "unit": "nameplate",
+       "where": "photo 4 boiler room"
+      },
+      "heating_age": {
+       "value": 11,
+       "unit": "years",
+       "where": "photo 4 nameplate"
+      },
+      "floors": {
+       "value": 3,
+       "unit": "storeys",
+       "where": "photo 1 facade"
+      }
+     }
+    }
+   ],
+   "best_true": {
+    "package": [
+     "basement"
+    ],
+    "npv": 15279.45715895801,
+    "class_after": "D"
+   },
+   "designs": {
+    "status_quo": {
+     "package": [
+      "basement",
+      "windows",
+      "heat_pump"
+     ],
+     "believed": {
+      "year_built": 1991,
+      "units": 7,
+      "floors": 3,
+      "living_area": 570.6,
+      "heating": "gas",
+      "heating_age": 11,
+      "final_kwh_m2": 172.0,
+      "annual_kwh": 67545.3,
+      "windows_done": false,
+      "roof_done": false,
+      "facade_done": false
+     },
+     "predicted_capex": 115262.97403426352,
+     "true_capex": 207836.85583332786,
+     "predicted_npv": 67739.25332193248,
+     "true_npv": 11354.115244097266,
+     "class_after": "A+",
+     "hours": 336.0,
+     "hallucinated": 0
+    },
+    "llm_alone": {
+     "package": [
+      "roof",
+      "heat_pump"
+     ],
+     "believed": {
+      "year_built": 1991,
+      "units": 7,
+      "living_area": 548.8,
+      "heating": "gas",
+      "heating_age": 16,
+      "final_kwh_m2": 91.3,
+      "windows_done": true,
+      "roof_done": false,
+      "facade_done": false,
+      "floors": 3,
+      "annual_kwh": 65167
+     },
+     "predicted_capex": 94938.19536016198,
+     "true_capex": 169492.9224904409,
+     "predicted_npv": 52507.72695254022,
+     "true_npv": -2444.212423891193,
+     "class_after": "A",
+     "hours": 0.01611111111111111,
+     "hallucinated": 0
+    },
+    "engine": {
+     "package": [
+      "basement",
+      "windows",
+      "heat_pump"
+     ],
+     "believed": {
+      "year_built": 2991.0,
+      "units": 7,
+      "floors": 3,
+      "living_area": 549.2,
+      "heating": "gas",
+      "heating_age": 11,
+      "final_kwh_m2": 114.1,
+      "annual_kwh": 65167,
+      "windows_done": false,
+      "roof_done": false,
+      "facade_done": false
+     },
+     "predicted_capex": 141769.94419386322,
+     "true_capex": 207836.85583332786,
+     "predicted_npv": 50848.531589376435,
+     "true_npv": 11354.115244097266,
+     "class_after": "A+",
+     "hours": 0.004722222222222222,
+     "hallucinated": 0
+    }
+   },
+   "seed": 2
+  }
+ ]
+}

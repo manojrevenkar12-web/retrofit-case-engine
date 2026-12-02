@@ -1,0 +1,9 @@
+.fig { display: grid; gap: var(--space-2); margin-top: var(--space-3); }
+.scale { display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; }
+.cell { position: relative; height: 2rem; display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--ink); }
+.cell span { font-size: var(--step--1); }
+.today, .after { position: absolute; top: 100%; margin-top: 4px; font-size: 0.72rem; font-weight: 600; white-space: nowrap; }
+.today::before, .after::before { content: "▲ "; }
+.after { color: var(--ink); }
+.today { color: var(--ink-2); }
+.cap { font-size: var(--step--1); color: var(--ink-3); margin-top: var(--space-4); }

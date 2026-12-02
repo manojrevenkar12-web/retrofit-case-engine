@@ -1,0 +1,17 @@
+review:
+  conflict_tolerance: 0.25     # certificate vs bills, plan vs certificate: beyond this, escalate
+  min_confidence: 0.7
+request_docs_if_decision_changes: true
+doc_request_days: 3
+costmodel:
+  history_projects: 900        # completed projects the cost model learns from (per seed)
+  quantiles: [0.1, 0.5, 0.9]
+quotes:
+  quotes_per_seed: 160
+  anomaly_share: 0.3
+  anomalies: {inflated_quantity: 0.35, duplicate_line: 0.2, price_outlier: 0.3, missing_item: 0.15}
+  unit_price_tolerance: 0.3
+  quantity_tolerance: 0.12
+seeds:
+  dev: [1, 2]
+  heldout: [41, 42, 43]

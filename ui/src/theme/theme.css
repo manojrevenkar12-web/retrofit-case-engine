@@ -1,0 +1,49 @@
+/* Tokens. Chalk paper and graphite ink of a planning office; the energy-label scale from the German Energieausweis
+   is the one place with strong colour. Design colours (validated for colour-blind readers) are used only in charts. */
+:root {
+  --paper: #f1f2ee;
+  --surface: #fbfbf9;
+  --band: #e2e4de;
+  --ink: #1d2124;
+  --ink-2: #4a5256;
+  --ink-3: #737b7f;
+  --rule: #cfd3cc;
+  --rule-strong: #8c948f;
+  --consultant: #d9a33a;
+  --alone: #c13b2f;
+  --engine: #1f5fa8;
+  --cls-ap: #0b8a3e; --cls-a: #3aa346; --cls-b: #8dc63f; --cls-c: #c9d62a; --cls-d: #f2e01c;
+  --cls-e: #fdb913; --cls-f: #f37021; --cls-g: #e2342b; --cls-h: #a8201a;
+  --font: "Barlow", system-ui, sans-serif;
+  --step--1: 0.82rem;
+  --step-0: 1rem;
+  --step-1: 1.2rem;
+  --step-2: 1.6rem;
+  --step-3: 2.2rem;
+  --step-4: 3.6rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 4rem;
+  --radius: 2px;
+  --measure: 66ch;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.5; }
+body { min-height: 100vh; }
+h1, h2, h3 { line-height: 1.1; font-weight: 600; }
+code { font-size: 0.9em; background: var(--band); padding: 0 0.25em; border-radius: var(--radius); }
+:focus-visible { outline: 3px solid var(--engine); outline-offset: 2px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; min-width: 52rem; }
+th { text-align: left; font-weight: 600; font-size: var(--step--1); color: var(--ink-2); vertical-align: bottom; }
+th, td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--rule); }
+td.num, th.num { text-align: right; }
+td.num { white-space: nowrap; }
+tbody th[scope="row"] { font-weight: 400; color: var(--ink); min-width: 15rem; }
+tr.ours th[scope="row"], tr.ours td { font-weight: 600; background: var(--surface); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.scroll { overflow-x: auto; }

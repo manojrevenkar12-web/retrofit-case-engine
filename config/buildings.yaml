@@ -1,0 +1,33 @@
+# The simulated portfolio: multi-family buildings with their own truth. Values are plausible for German
+# post-war rental stock; nothing here is measured at a real company.
+buildings_per_seed: 120
+age_classes:                 # year range, share of stock, U-values of the original envelope (W/m²K)
+  "1919-1948": {years: [1919, 1948], share: 0.14, u: {facade: 1.6, roof: 1.2, basement: 1.2, windows: 2.8}}
+  "1949-1957": {years: [1949, 1957], share: 0.16, u: {facade: 1.4, roof: 1.4, basement: 1.1, windows: 2.8}}
+  "1958-1968": {years: [1958, 1968], share: 0.27, u: {facade: 1.2, roof: 1.0, basement: 1.0, windows: 2.8}}
+  "1969-1978": {years: [1969, 1978], share: 0.25, u: {facade: 1.0, roof: 0.8, basement: 0.9, windows: 2.7}}
+  "1979-1994": {years: [1979, 1994], share: 0.18, u: {facade: 0.6, roof: 0.5, basement: 0.7, windows: 2.6}}
+units: [4, 24]               # flats per building
+flat_m2: [52, 82]            # average flat size
+floors: [3, 6]
+already_done:                # share of buildings where a part was already renewed
+  windows: 0.45
+  roof: 0.25
+  facade: 0.08
+  basement: 0.05
+renewed_u: {facade: 0.35, roof: 0.30, basement: 0.40, windows: 1.6}
+heating: {gas: 0.72, oil: 0.18, district: 0.10}
+heating_age: [4, 32]         # years
+rent_eur_m2: [6.2, 11.5]     # net cold rent
+regions: {berlin: 0.35, nrw: 0.3, hamburg: 0.12, munich: 0.1, other: 0.13}
+hidden_cost_factor: [0.85, 1.35]   # access, scaffolding, condition: what makes one building dearer than the table
+docs:                        # what a landlord sends with the first enquiry
+  energy_certificate: 0.82   # share of buildings that send one
+  certificate_demand_type: 0.45   # share of certificates that are demand-based (Bedarfsausweis), rest consumption-based
+  certificate_outdated: 0.2  # certificate predates a later window or roof renewal
+  utility_bills: 0.78
+  bills_in_m3: 0.35          # gas bills in cubic metres instead of kWh
+  floor_plan: 0.7
+  floor_plan_gross_area: 0.3 # plan shows gross floor area, not living area
+  photos: 1.0
+  scan_quality: [0.6, 1.0]   # 1 = clean digital PDF
